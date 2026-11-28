@@ -1,0 +1,40 @@
+api_version = "2026-10"
+
+[[extensions]]
+name = "Delivery instructions"
+handle = "delivery-instructions"
+type = "ui_extension"
+
+# Static target directly under the shipping methods. Shipping step targets
+# only render on Shopify Plus stores.
+[[extensions.targeting]]
+module = "./src/DeliveryInstructions.tsx"
+target = "purchase.checkout.shipping-option-list.render-after"
+
+[extensions.settings]
+
+[[extensions.settings.fields]]
+key = "instructions_label"
+type = "single_line_text_field"
+name = "Field label"
+description = "Shown above the text box. Defaults to \"Delivery instructions\"."
+
+[[extensions.settings.fields]]
+key = "max_length"
+type = "number_integer"
+name = "Character limit"
+description = "Between 20 and 500. Defaults to 250."
+
+  [[extensions.settings.fields.validations]]
+  name = "min"
+  value = "20"
+
+  [[extensions.settings.fields.validations]]
+  name = "max"
+  value = "500"
+
+[[extensions.settings.fields]]
+key = "show_gift_option"
+type = "boolean"
+name = "Show gift message option"
+description = "On unless you turn it off."

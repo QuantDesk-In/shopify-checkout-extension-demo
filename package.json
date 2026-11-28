@@ -22,10 +22,12 @@
     "build": "shopify app build",
     "deploy": "shopify app deploy",
     "info": "shopify app info",
-    "test": "vitest run"
+    "test": "vitest run",
+    "typecheck": "tsc -p extensions/delivery-instructions"
   },
   "devDependencies": {
     "@shopify/cli": "^5.1.0",
+    "typescript": "^7.0.2",
     "vitest": "^5.1.1"
   }
 }

@@ -1,0 +1,8 @@
+{
+  "instructionsLabel": "Delivery instructions",
+  "characterCount": "{{count}} of {{max}} characters",
+  "tooLong": "Use {{max}} characters or fewer.",
+  "giftLabel": "This order is a gift",
+  "giftMessageLabel": "Gift message",
+  "saveFailed": "We couldn't save this. Try again, or add it to the order note."
+}

@@ -16,3 +16,28 @@ scopes = ""
 
 [auth]
 redirect_urls = ["https://shopify.dev/apps/default-app-home/api/auth"]
+
+# Order metafields filled from the cart metafields that the delivery
+# instructions extension writes. cart_to_order_copyable copies the cart value
+# to the order when the order is created; namespace and key must match.
+# See https://shopify.dev/docs/apps/build/metafields/use-metafield-capabilities
+
+[order.metafields.app.delivery_instructions]
+name = "Delivery instructions"
+description = "Entered by the buyer at checkout."
+type = "multi_line_text_field"
+access.admin = "merchant_read"
+capabilities.cart_to_order_copyable = true
+
+[order.metafields.app.gift]
+name = "Gift order"
+type = "boolean"
+access.admin = "merchant_read"
+capabilities.cart_to_order_copyable = true
+
+[order.metafields.app.gift_message]
+name = "Gift message"
+description = "Entered by the buyer at checkout."
+type = "multi_line_text_field"
+access.admin = "merchant_read"
+capabilities.cart_to_order_copyable = true
