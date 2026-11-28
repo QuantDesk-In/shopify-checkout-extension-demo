@@ -1,0 +1,17 @@
+node_modules/
+dist/
+coverage/
+.DS_Store
+*.log
+.env
+.env.*
+
+# Extension build output
+extensions/*/dist/
+extensions/*/build/
+extensions/*/manifest.json
+
+# Shopify CLI state from `shopify app dev`
+.shopify/
+.shopify.lock
+shopify.app.*.toml
