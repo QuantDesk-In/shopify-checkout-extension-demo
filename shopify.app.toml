@@ -12,8 +12,9 @@ automatically_update_urls_on_dev = true
 api_version = "2026-10"
 
 [access_scopes]
-# The web pixel needs both to be connected with webPixelCreate.
-scopes = "write_pixels,read_customer_events"
+# write_orders: the order metafield definitions below need it, or deploy fails.
+# write_pixels and read_customer_events: the web pixel needs both to be connected with webPixelCreate.
+scopes = "write_orders,write_pixels,read_customer_events"
 
 [auth]
 redirect_urls = ["https://shopify.dev/apps/default-app-home/api/auth"]

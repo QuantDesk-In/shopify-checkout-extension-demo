@@ -64,7 +64,7 @@ Values are saved with `shopify.applyMetafieldChange` as cart metafields in the a
 | `$app.gift` | `boolean` |
 | `$app.gift_message` | `multi_line_text_field` |
 
-`shopify.app.toml` declares matching order metafield definitions with `capabilities.cart_to_order_copyable = true`, so Shopify copies each value to the order when the order is created. Merchants can read them on the order in the admin (`access.admin = "merchant_read"`), and the app reads them through the Admin API with namespace `$app`.
+`shopify.app.toml` declares matching order metafield definitions with `capabilities.cart_to_order_copyable = true`, so Shopify copies each value to the order when the order is created. The definitions need the `write_orders` scope. The values don't appear on the order page in the admin by default; the app reads them through the Admin API with namespace `$app`, and reading orders needs approval for protected customer data.
 
 This uses cart metafields rather than cart attributes because `applyAttributeChange` is deprecated in favour of cart metafields. Attributes are also shared, so any other app or theme can overwrite them.
 
