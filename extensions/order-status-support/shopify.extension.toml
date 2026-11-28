@@ -1,0 +1,26 @@
+api_version = "2026-10"
+
+[[extensions]]
+name = "Order help and reorder"
+handle = "order-status-support"
+type = "ui_extension"
+
+# Order status page targets belong to customer account UI extensions. The
+# merchant places this block in the checkout and accounts editor.
+[[extensions.targeting]]
+module = "./src/OrderStatusBlock.tsx"
+target = "customer-account.order-status.block.render"
+
+[extensions.settings]
+
+[[extensions.settings.fields]]
+key = "support_url"
+type = "single_line_text_field"
+name = "Support page"
+description = "Full URL or a store path such as /pages/contact. The order number is added as ?order=. Leave empty to hide the link."
+
+[[extensions.settings.fields]]
+key = "show_reorder"
+type = "boolean"
+name = "Show reorder button"
+description = "On unless you turn it off."

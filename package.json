@@ -23,7 +23,7 @@
     "deploy": "shopify app deploy",
     "info": "shopify app info",
     "test": "vitest run",
-    "typecheck": "tsc -p extensions/delivery-instructions"
+    "typecheck": "tsc -p extensions/delivery-instructions && tsc -p extensions/thank-you-survey && tsc -p extensions/order-status-support"
   },
   "devDependencies": {
     "@shopify/cli": "^5.1.0",

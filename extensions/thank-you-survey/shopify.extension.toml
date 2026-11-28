@@ -1,0 +1,26 @@
+api_version = "2026-10"
+
+[[extensions]]
+name = "Post-purchase survey"
+handle = "thank-you-survey"
+type = "ui_extension"
+
+# Block target: the merchant places it on the Thank you page in the checkout
+# and accounts editor. Works on all plans.
+[[extensions.targeting]]
+module = "./src/Survey.tsx"
+target = "purchase.thank-you.block.render"
+
+[extensions.settings]
+
+[[extensions.settings.fields]]
+key = "question"
+type = "single_line_text_field"
+name = "Question"
+description = "Defaults to \"How did you hear about us?\"."
+
+[[extensions.settings.fields]]
+key = "options"
+type = "multi_line_text_field"
+name = "Answers"
+description = "One answer per line, up to 8. Leave empty for the default list."
