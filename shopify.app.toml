@@ -12,7 +12,8 @@ automatically_update_urls_on_dev = true
 api_version = "2026-10"
 
 [access_scopes]
-scopes = ""
+# The web pixel needs both to be connected with webPixelCreate.
+scopes = "write_pixels,read_customer_events"
 
 [auth]
 redirect_urls = ["https://shopify.dev/apps/default-app-home/api/auth"]

@@ -1,0 +1,24 @@
+name = "Conversion pixel"
+type = "web_pixel_extension"
+runtime_context = "strict"
+
+# Shopify loads the pixel only when the visitor allows every purpose marked
+# true here. Analytics is enough to load; src/index.ts also checks marketing
+# and sale-of-data consent before it sends a purchase event.
+# See https://shopify.dev/docs/api/web-pixels-api/pixel-privacy
+[customer_privacy]
+analytics = true
+marketing = false
+preferences = false
+sale_of_data = "disabled"
+
+[settings]
+type = "object"
+
+[settings.fields.endpoint]
+name = "Endpoint URL"
+description = "HTTPS URL that receives a POST for each event."
+type = "single_line_text_field"
+validations = [
+  { name = "min", value = "9" }
+]
