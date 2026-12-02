@@ -216,7 +216,7 @@ This creates an app version with all four extensions and the order metafield def
 
 ## Need your checkout scripts moved?
 
-Quantdesk moves additional scripts and checkout.liquid customisations to extensions and pixels: https://shopify.quantdesk.in
+Quantdesk moves additional scripts and checkout.liquid customisations to extensions and pixels: https://quantdeskhq.com/shopify/agencies/
 
 ## License
 
